@@ -1,9 +1,8 @@
 # Neovim Config
 
-Depends on Neovim version += 0.12.
+Depends on Neovim version >= 0.12.
 
 ## Installation
 
-```
-git clone git@github.com:eduardo-eiji-goto/nvim.git "${XDG_CONFIG_HOME:-$HOME/.config}"/nvim
-```
+This config is part of the [.dotfiles](https://github.com/eduardo-eiji-goto/.dotfiles)
+repository and is installed together with it (see the root `README.md`).
