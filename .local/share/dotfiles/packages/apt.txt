@@ -1,0 +1,14 @@
+build-essential
+curl
+fastfetch
+ffmpeg
+git
+gnome-tweaks
+golang-go
+htop
+net-tools
+ripgrep
+tmux
+tree
+wget
+whois

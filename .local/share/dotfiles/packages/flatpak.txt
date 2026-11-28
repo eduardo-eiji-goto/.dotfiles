@@ -1,0 +1,11 @@
+com.discordapp.Discord
+com.github.IsmaelMartinez.teams_for_linux
+com.google.Chrome
+com.mongodb.Compass
+com.obsproject.Studio
+com.stremio.Stremio
+com.valvesoftware.Steam
+it.mijorus.gearlever
+org.fedoraproject.MediaWriter
+org.inkscape.Inkscape
+org.libreoffice.LibreOffice
