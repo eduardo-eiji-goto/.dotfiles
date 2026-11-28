@@ -1,0 +1,7 @@
+[user]
+	email = eduardo.e.goto@gmail.com
+	name = eduardo-eiji-goto
+[push]
+	autoSetupRemote = true
+[init]
+	defaultBranch = main
