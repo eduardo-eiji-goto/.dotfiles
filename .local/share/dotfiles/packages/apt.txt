@@ -2,10 +2,12 @@ build-essential
 curl
 fastfetch
 ffmpeg
+flatpak
 git
 gnome-tweaks
 golang-go
 htop
+libfuse2t64
 net-tools
 ripgrep
 tmux
