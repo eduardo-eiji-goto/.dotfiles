@@ -22,3 +22,7 @@ node = "24"
 "npm:vscode-langservers-extracted" = "latest"
 "npm:prettier" = "latest"
 
+# Bash
+"npm:bash-language-server" = "latest"
+"aqua:koalaman/shellcheck" = "latest"
+"aqua:mvdan/sh" = "latest" # provides shfmt

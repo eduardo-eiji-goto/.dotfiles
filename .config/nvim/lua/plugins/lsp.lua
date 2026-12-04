@@ -25,6 +25,8 @@ vim.lsp.enable({
 	-- Javascript
 	-- "ts_ls",
 	"eslint",
+	-- Bash
+	"bashls",
 })
 
 -- Folding: default to indent, switch to LSP folding ranges when supported

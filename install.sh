@@ -3,7 +3,7 @@ set -euo pipefail
 
 # Local Bin
 if ! grep -qxF 'export PATH="$HOME/.local/bin:$PATH"' ~/.bashrc; then
-  echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc && source ~/.bashrc
+  echo 'export PATH="$HOME/.local/bin:$PATH"' >>~/.bashrc && source ~/.bashrc
 fi
 
 # APT Packages
@@ -23,9 +23,9 @@ cp ~/.dotfiles/.gitconfig ~/
 
 # Neovim
 if ! command -v nvim >/dev/null 2>&1; then
-	curl -LO https://github.com/neovim/neovim/releases/latest/download/nvim-linux-x86_64.appimage
-	chmod u+x nvim-linux-x86_64.appimage
-	sudo mv nvim-linux-x86_64.appimage ~/.local/bin/nvim
+  curl -LO https://github.com/neovim/neovim/releases/latest/download/nvim-linux-x86_64.appimage
+  chmod u+x nvim-linux-x86_64.appimage
+  sudo mv nvim-linux-x86_64.appimage ~/.local/bin/nvim
 fi
 
 # Claude

@@ -14,6 +14,8 @@ require("conform").setup({
 		javascriptreact = { "prettier" },
 		vue = { "prettier" },
 		markdown = { "prettier" },
+		sh = { "shfmt" },
+		bash = { "shfmt" },
 	},
 	format_on_save = {
 		-- These options will be passed to conform.format()
