@@ -1,10 +1,6 @@
 # .dotfiles
 
 ```
-git clone --bare <url> $HOME/.dotfiles
-dot config --local status.showUntrackedFiles no
+git clone git@github.com:eduardo-eiji-goto/.dotfiles.git
+bash .dotfiles/install.sh
 ```
-
-## Contents
-
-- `.config/nvim` — Neovim config (requires Neovim >= 0.12)
