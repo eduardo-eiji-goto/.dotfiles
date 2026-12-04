@@ -1,7 +1,4 @@
-# Dotfiles
-alias dot='git --git-dir=$HOME/.dotfiles --work-tree=$HOME'
-
-# Claude
+alias tree="tree -a -I '.git|node_modules'"
 alias claude="claude --permission-mode plan"
 
 # Git Workspace
