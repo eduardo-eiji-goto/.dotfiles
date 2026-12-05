@@ -28,8 +28,8 @@ git-reset-all() {
 
 if [ -r /usr/lib/git-core/git-sh-prompt ]; then
   . /usr/lib/git-core/git-sh-prompt
-  GIT_PS1_SHOWDIRTYSTATE=1     # * alterações não staged, + staged
-  GIT_PS1_SHOWUNTRACKEDFILES=1 # % arquivos não rastreados
-  GIT_PS1_SHOWUPSTREAM=auto    # > commits não enviados, < atrás, <> divergiu, = em dia
+  GIT_PS1_SHOWDIRTYSTATE=1 # * alterações não staged, + staged
+  # GIT_PS1_SHOWUNTRACKEDFILES=1 # % arquivos não rastreados
+  # GIT_PS1_SHOWUPSTREAM=auto    # > commits não enviados, < atrás, <> divergiu, = em dia
   PS1='${debian_chroot:+($debian_chroot)}\[\033[01;34m\]\w\[\033[00m\]\[\e[01;33m\]$(__git_ps1 " (%s)")\[\e[00m\]\n'
 fi
