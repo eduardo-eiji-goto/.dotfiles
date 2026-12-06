@@ -2,6 +2,10 @@
 set -euo pipefail
 
 # Local Bin
+if [ ! -d "$HOME/.local/bin" ]; then
+  mkdir -p "$HOME/.local/bin"
+fi
+
 if ! grep -qxF 'export PATH="$HOME/.local/bin:$PATH"' ~/.bashrc; then
   echo 'export PATH="$HOME/.local/bin:$PATH"' >>~/.bashrc && source ~/.bashrc
 fi
